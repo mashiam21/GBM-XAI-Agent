@@ -1,0 +1,809 @@
+{
+ "source": "scripts 18, 19, 19b and the strict-network check (leak-free GAT: clean IntOGen labels, no mutation features)",
+ "strict_network_note": "rank among non-training genes of the same clean GAT trained on STRING v12.5 experiments + co-expression edges only (script 18); holds = top 500",
+ "genes": {
+  "JUN": {
+   "rank": 1,
+   "rank_degree_adjusted": 79,
+   "degree": 253,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.13,
+   "top_neighbours": "CDKN2A, EGFR, PRKACG, RUNX1, ETS1",
+   "n_gbm_papers": 268,
+   "rank_strict_network": 22,
+   "degree_sensitive": false,
+   "category": "Most robust candidate"
+  },
+  "CDK6": {
+   "rank": 2,
+   "rank_degree_adjusted": 51,
+   "degree": 64,
+   "tier": "A: known GBM driver recovered",
+   "own_share": 0.15,
+   "top_neighbours": "CDKN2A, CDKN2B, CDK4, E2F4, CDKN2C",
+   "n_gbm_papers": 119,
+   "degree_sensitive": false,
+   "category": "Known GBM driver recovered"
+  },
+  "MDM4": {
+   "rank": 3,
+   "rank_degree_adjusted": 16,
+   "degree": 32,
+   "tier": "A: known GBM driver recovered",
+   "own_share": 0.13,
+   "top_neighbours": "CDKN2A, PTEN, TCHP, MDM2, UBE2D1",
+   "n_gbm_papers": 33,
+   "degree_sensitive": false,
+   "category": "Known GBM driver recovered"
+  },
+  "CDKN2B": {
+   "rank": 4,
+   "rank_degree_adjusted": 15,
+   "degree": 25,
+   "tier": "A: known GBM driver recovered",
+   "own_share": 0.45,
+   "top_neighbours": "CDKN2A, MTAP, CDKN2C, IGF2BP2, CDK6",
+   "n_gbm_papers": 42,
+   "degree_sensitive": false,
+   "category": "Known GBM driver recovered"
+  },
+  "DNMT1": {
+   "rank": 5,
+   "rank_degree_adjusted": 110,
+   "degree": 114,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.11,
+   "top_neighbours": "CDKN2A, H2AFX, CDK4, STAT3, CTCF",
+   "n_gbm_papers": 47,
+   "rank_strict_network": 179,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "H2AFX": {
+   "rank": 6,
+   "rank_degree_adjusted": 111,
+   "degree": 146,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.12,
+   "top_neighbours": "CDKN2A, CDK2, HIST1H2BK, HDAC11, CDK4",
+   "n_gbm_papers": 3,
+   "rank_strict_network": 7151,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "MCM2": {
+   "rank": 7,
+   "rank_degree_adjusted": 122,
+   "degree": 98,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.11,
+   "top_neighbours": "CDKN2A, CDK4, CDK6, MCM10, POLE3",
+   "n_gbm_papers": 13,
+   "rank_strict_network": 57,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "IGF2BP2": {
+   "rank": 8,
+   "rank_degree_adjusted": 40,
+   "degree": 36,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.1,
+   "top_neighbours": "CDKN2B, CDKN2A, CDKAL1, EGFR, SOX2",
+   "n_gbm_papers": 20,
+   "rank_strict_network": 330,
+   "degree_sensitive": false,
+   "category": "Most robust candidate"
+  },
+  "CEBPB": {
+   "rank": 9,
+   "rank_degree_adjusted": 128,
+   "degree": 91,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.11,
+   "top_neighbours": "CDKN2B, STAT1, FOSL1, DDIT3, KDM5A",
+   "n_gbm_papers": 15,
+   "rank_strict_network": 320,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "CCNL2": {
+   "rank": 10,
+   "rank_degree_adjusted": 85,
+   "degree": 64,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.1,
+   "top_neighbours": "CDKN2A, CDKN2B, CDKN2C, CDK4, CCND2",
+   "n_gbm_papers": 1,
+   "rank_strict_network": 8421,
+   "degree_sensitive": false,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "UCHL1": {
+   "rank": 11,
+   "rank_degree_adjusted": 23,
+   "degree": 31,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.1,
+   "top_neighbours": "CDKN2A, EGFR, MDM2, TP53, HSP90AA1",
+   "n_gbm_papers": 9,
+   "rank_strict_network": 69,
+   "degree_sensitive": false,
+   "category": "Most robust candidate"
+  },
+  "MAT2A": {
+   "rank": 12,
+   "rank_degree_adjusted": 17,
+   "degree": 24,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.17,
+   "top_neighbours": "MTAP, SRM, DNMT1, DNMT3B, MAT1A",
+   "n_gbm_papers": 5,
+   "rank_strict_network": 1981,
+   "degree_sensitive": false,
+   "category": "Knowledge-based hypothesis (MTAP-methionine salvage)"
+  },
+  "SMS": {
+   "rank": 13,
+   "rank_degree_adjusted": 11,
+   "degree": 15,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.12,
+   "top_neighbours": "MTAP, SRM, PAOX, MAT1A, MAT2A",
+   "n_gbm_papers": 8,
+   "rank_strict_network": 11042,
+   "degree_sensitive": false,
+   "category": "Knowledge-based hypothesis (MTAP-methionine salvage)"
+  },
+  "ARF5": {
+   "rank": 14,
+   "rank_degree_adjusted": 18,
+   "degree": 27,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.15,
+   "top_neighbours": "CDKN2A, ARFIP2, ARF1, ASAP1, ARF3",
+   "n_gbm_papers": 3,
+   "rank_strict_network": 424,
+   "degree_sensitive": false,
+   "category": "Network-robust candidate"
+  },
+  "ARF1": {
+   "rank": 15,
+   "rank_degree_adjusted": 150,
+   "degree": 96,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.19,
+   "top_neighbours": "CDKN2A, ARF5, ARFIP2, COPA, PLEKHA3",
+   "n_gbm_papers": 7,
+   "rank_strict_network": 9430,
+   "degree_sensitive": true,
+   "category": "Artefact (STRING v12.0 CDKN2A link)"
+  },
+  "MAPK14": {
+   "rank": 17,
+   "rank_degree_adjusted": 157,
+   "degree": 144,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.13,
+   "top_neighbours": "CDKN2A, EGFR, DDIT3, MAPK1, DUSP12",
+   "n_gbm_papers": 12,
+   "rank_strict_network": 123,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "CDH13": {
+   "rank": 18,
+   "rank_degree_adjusted": 14,
+   "degree": 16,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.11,
+   "top_neighbours": "CDKN2A, RASSF1, CTNNB1, CDH15, ADIPOQ",
+   "n_gbm_papers": 5,
+   "rank_strict_network": 2750,
+   "degree_sensitive": false,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "CDC6": {
+   "rank": 19,
+   "rank_degree_adjusted": 167,
+   "degree": 128,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.1,
+   "top_neighbours": "CDKN2A, PCNA, CDK4, ANAPC1, CDK6",
+   "n_gbm_papers": 5,
+   "rank_strict_network": 65,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "ETS1": {
+   "rank": 20,
+   "rank_degree_adjusted": 53,
+   "degree": 35,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.1,
+   "top_neighbours": "CDKN2A, MAPK1, JUN, SMAD3, EP300",
+   "n_gbm_papers": 19,
+   "rank_strict_network": 68,
+   "degree_sensitive": false,
+   "category": "Most robust candidate"
+  },
+  "CDK5": {
+   "rank": 21,
+   "rank_degree_adjusted": 114,
+   "degree": 69,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.09,
+   "top_neighbours": "CDKN2A, NDEL1, CCND2, CDKN1B, CDK4",
+   "n_gbm_papers": 27,
+   "rank_strict_network": 925,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "CDK2": {
+   "rank": 22,
+   "rank_degree_adjusted": 180,
+   "degree": 178,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.13,
+   "top_neighbours": "CDKN2A, CDKN2B, CDK6, CCND2, SKP1",
+   "n_gbm_papers": 111,
+   "rank_strict_network": 200,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "GGA1": {
+   "rank": 23,
+   "rank_degree_adjusted": 25,
+   "degree": 23,
+   "tier": "D: robust, novel hypothesis",
+   "own_share": 0.14,
+   "top_neighbours": "CDKN2A, GGA3, ARF3, ARF1, ARF6",
+   "n_gbm_papers": 0,
+   "rank_strict_network": 2274,
+   "degree_sensitive": false,
+   "category": "Artefact (STRING v12.0 CDKN2A link)"
+  },
+  "SOX2": {
+   "rank": 24,
+   "rank_degree_adjusted": 181,
+   "degree": 145,
+   "tier": "A: known GBM driver recovered",
+   "own_share": 0.13,
+   "top_neighbours": "CDKN2A, EGFR, NACC1, HDAC1, TP63",
+   "n_gbm_papers": 532,
+   "degree_sensitive": true,
+   "category": "Known GBM driver recovered"
+  },
+  "MAPK12": {
+   "rank": 25,
+   "rank_degree_adjusted": 191,
+   "degree": 104,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.09,
+   "top_neighbours": "CDKN2A, MAPK1, MAPK8, SP1, JUNB",
+   "n_gbm_papers": 3,
+   "rank_strict_network": 124,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "GGA3": {
+   "rank": 26,
+   "rank_degree_adjusted": 27,
+   "degree": 24,
+   "tier": "D: robust, novel hypothesis",
+   "own_share": 0.18,
+   "top_neighbours": "CDKN2A, GGA1, ARF3, ARF1, AP1M1",
+   "n_gbm_papers": 0,
+   "rank_strict_network": 2416,
+   "degree_sensitive": false,
+   "category": "Artefact (STRING v12.0 CDKN2A link)"
+  },
+  "E2F1": {
+   "rank": 27,
+   "rank_degree_adjusted": 200,
+   "degree": 131,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.09,
+   "top_neighbours": "CDKN2A, EGFR, CDK4, CCND2, MDM4",
+   "n_gbm_papers": 85,
+   "rank_strict_network": 254,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "CYTH1": {
+   "rank": 29,
+   "rank_degree_adjusted": 19,
+   "degree": 18,
+   "tier": "D: robust, novel hypothesis",
+   "own_share": 0.1,
+   "top_neighbours": "CDKN2A, CYTH2, ARF5, ARF3, FRMD4A",
+   "n_gbm_papers": 0,
+   "rank_strict_network": 3387,
+   "degree_sensitive": false,
+   "category": "Artefact (STRING v12.0 CDKN2A link)"
+  },
+  "CDKN3": {
+   "rank": 30,
+   "rank_degree_adjusted": 146,
+   "degree": 64,
+   "tier": "D: robust, novel hypothesis",
+   "own_share": 0.08,
+   "top_neighbours": "CDKN2A, CDKN2B, CDK6, MDM2, CDKN1B",
+   "n_gbm_papers": 0,
+   "rank_strict_network": 2367,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "CDKN1C": {
+   "rank": 31,
+   "rank_degree_adjusted": 109,
+   "degree": 48,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.09,
+   "top_neighbours": "CDKN2A, CDKN2B, CDKN2C, CDK4, CCND2",
+   "n_gbm_papers": 3,
+   "rank_strict_network": 182,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "GDA": {
+   "rank": 32,
+   "rank_degree_adjusted": 20,
+   "degree": 18,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.11,
+   "top_neighbours": "MTAP, UPP1, UPP2, AOX1, DLG3",
+   "n_gbm_papers": 2,
+   "rank_strict_network": 798,
+   "degree_sensitive": false,
+   "category": "Knowledge-based hypothesis (MTAP-methionine salvage)"
+  },
+  "MAPK13": {
+   "rank": 33,
+   "rank_degree_adjusted": 219,
+   "degree": 95,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.07,
+   "top_neighbours": "CDKN2A, MAPK8, MAPK1, MAPK12, GNB1",
+   "n_gbm_papers": 5,
+   "rank_strict_network": 1082,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "IL8": {
+   "rank": 34,
+   "rank_degree_adjusted": 228,
+   "degree": 211,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.09,
+   "top_neighbours": "EGFR, IFNA1, IFNB1, HIF1A, CCR1",
+   "n_gbm_papers": 197,
+   "rank_strict_network": 15777,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "KDM6B": {
+   "rank": 35,
+   "rank_degree_adjusted": 113,
+   "degree": 56,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.06,
+   "top_neighbours": "CDKN2A, H2AFX, BMI1, HIST2H2AC, HIST2H3D",
+   "n_gbm_papers": 7,
+   "rank_strict_network": 5502,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "SP1": {
+   "rank": 36,
+   "rank_degree_adjusted": 159,
+   "degree": 79,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.12,
+   "top_neighbours": "CDKN2B, MYCN, JUN, MDM2, SMAD4",
+   "n_gbm_papers": 112,
+   "rank_strict_network": 350,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "RRAS": {
+   "rank": 37,
+   "rank_degree_adjusted": 163,
+   "degree": 74,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.07,
+   "top_neighbours": "CDKN2A, RASSF1, RRAS2, NF1, RAPGEF3",
+   "n_gbm_papers": 6,
+   "rank_strict_network": 1467,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "ARFIP2": {
+   "rank": 38,
+   "rank_degree_adjusted": 7,
+   "degree": 8,
+   "tier": "D: robust, novel hypothesis",
+   "own_share": 0.16,
+   "top_neighbours": "CDKN2A, ARF5, ARF1, RAC1, ARF3",
+   "n_gbm_papers": 0,
+   "rank_strict_network": 9728,
+   "degree_sensitive": false,
+   "category": "Artefact (STRING v12.0 CDKN2A link)"
+  },
+  "BMI1": {
+   "rank": 41,
+   "rank_degree_adjusted": 248,
+   "degree": 121,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.07,
+   "top_neighbours": "CDKN2A, E4F1, ANAPC7, PTEN, MSMB",
+   "n_gbm_papers": 86,
+   "rank_strict_network": 1124,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "MAPK11": {
+   "rank": 42,
+   "rank_degree_adjusted": 251,
+   "degree": 100,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.07,
+   "top_neighbours": "CDKN2A, MAPK8, FOXO4, MAPK1, MAPK12",
+   "n_gbm_papers": 4,
+   "rank_strict_network": 626,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "RNF2": {
+   "rank": 43,
+   "rank_degree_adjusted": 252,
+   "degree": 132,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.15,
+   "top_neighbours": "CDKN2A, CBX7, BMI1, EZH1, ASXL1",
+   "n_gbm_papers": 1,
+   "rank_strict_network": 710,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "SKP2": {
+   "rank": 44,
+   "rank_degree_adjusted": 168,
+   "degree": 80,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.1,
+   "top_neighbours": "CDKN2A, PTEN, CCND2, CDK6, CDK4",
+   "n_gbm_papers": 37,
+   "rank_strict_network": 611,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "CDC45": {
+   "rank": 45,
+   "rank_degree_adjusted": 253,
+   "degree": 156,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.08,
+   "top_neighbours": "CDKN2A, RFC2, CDK4, RBX1, CDK1",
+   "n_gbm_papers": 3,
+   "rank_strict_network": 213,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "CYTH2": {
+   "rank": 46,
+   "rank_degree_adjusted": 22,
+   "degree": 18,
+   "tier": "D: robust, novel hypothesis",
+   "own_share": 0.13,
+   "top_neighbours": "CDKN2A, ARF1, CYTH1, ARF6, CYTIP",
+   "n_gbm_papers": 0,
+   "rank_strict_network": 5525,
+   "degree_sensitive": false,
+   "category": "Artefact (STRING v12.0 CDKN2A link)"
+  },
+  "CCNB1": {
+   "rank": 47,
+   "rank_degree_adjusted": 261,
+   "degree": 205,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.08,
+   "top_neighbours": "CDKN2A, EGFR, FOXM1, CDK1, CDK6",
+   "n_gbm_papers": 21,
+   "rank_strict_network": 1257,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "CDKN2D": {
+   "rank": 48,
+   "rank_degree_adjusted": 31,
+   "degree": 12,
+   "tier": "D: robust, novel hypothesis",
+   "own_share": 0.1,
+   "top_neighbours": "CDKN2A, CCND2, CDK4, CDK6, CDKN1A",
+   "n_gbm_papers": 0,
+   "rank_strict_network": 1083,
+   "degree_sensitive": false,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "ORC5": {
+   "rank": 49,
+   "rank_degree_adjusted": 138,
+   "degree": 44,
+   "tier": "D: robust, novel hypothesis",
+   "own_share": 0.08,
+   "top_neighbours": "CDKN2A, CDC7, MCM10, POLE, ORC3",
+   "n_gbm_papers": 0,
+   "rank_strict_network": 311,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "ARF4": {
+   "rank": 50,
+   "rank_degree_adjusted": 49,
+   "degree": 28,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.14,
+   "top_neighbours": "CDKN2A, ARF5, ARF1, ARF3, RAB11A",
+   "n_gbm_papers": 4,
+   "rank_strict_network": 5223,
+   "degree_sensitive": false,
+   "category": "Artefact (STRING v12.0 CDKN2A link)"
+  },
+  "UBE2I": {
+   "rank": 52,
+   "rank_degree_adjusted": 281,
+   "degree": 142,
+   "tier": "C: robust, emerging in GBM",
+   "own_share": 0.14,
+   "top_neighbours": "CDKN2A, HSPB1, TOP1, MDM2, IPO13",
+   "n_gbm_papers": 1,
+   "rank_strict_network": 177,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "CCNE1": {
+   "rank": 53,
+   "rank_degree_adjusted": 188,
+   "degree": 66,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.05,
+   "top_neighbours": "CDKN2A, EGFR, CDC23, CDK4, CDK6",
+   "n_gbm_papers": 13,
+   "rank_strict_network": 380,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "AURKA": {
+   "rank": 54,
+   "rank_degree_adjusted": 285,
+   "degree": 122,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.09,
+   "top_neighbours": "CDKN2A, CDK4, MYCN, PTEN, CDKN1B",
+   "n_gbm_papers": 50,
+   "rank_strict_network": 279,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "BCL2L1": {
+   "rank": 55,
+   "rank_degree_adjusted": 286,
+   "degree": 137,
+   "tier": "B: robust, GBM literature support",
+   "own_share": 0.12,
+   "top_neighbours": "CDKN2A, EGFR, KRAS, TCHP, PMAIP1",
+   "n_gbm_papers": 10,
+   "rank_strict_network": 1850,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "RASSF1": {
+   "rank": 56,
+   "rank_degree_adjusted": 101,
+   "tier": "robust (19b)",
+   "rank_strict_network": 1494,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "NT5E": {
+   "rank": 57,
+   "rank_degree_adjusted": 294,
+   "tier": "robust (19b)",
+   "rank_strict_network": 4522,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "MCM10": {
+   "rank": 58,
+   "rank_degree_adjusted": 296,
+   "tier": "robust (19b)",
+   "rank_strict_network": 348,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "FOS": {
+   "rank": 59,
+   "rank_degree_adjusted": 303,
+   "tier": "robust (19b)",
+   "rank_strict_network": 18,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "HUWE1": {
+   "rank": 60,
+   "rank_degree_adjusted": 55,
+   "tier": "robust (19b)",
+   "rank_strict_network": 221,
+   "degree_sensitive": false,
+   "category": "Most robust candidate"
+  },
+  "AURKB": {
+   "rank": 61,
+   "rank_degree_adjusted": 318,
+   "tier": "robust (19b)",
+   "rank_strict_network": 17,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "SRM": {
+   "rank": 62,
+   "rank_degree_adjusted": 26,
+   "tier": "robust (19b)",
+   "rank_strict_network": 13507,
+   "degree_sensitive": false,
+   "category": "Knowledge-based hypothesis (MTAP-methionine salvage)"
+  },
+  "UPP1": {
+   "rank": 63,
+   "rank_degree_adjusted": 57,
+   "tier": "robust (19b)",
+   "rank_strict_network": 9545,
+   "degree_sensitive": false,
+   "category": "Knowledge-based hypothesis (MTAP-methionine salvage)"
+  },
+  "EGR1": {
+   "rank": 64,
+   "rank_degree_adjusted": 214,
+   "tier": "robust (19b)",
+   "rank_strict_network": 62,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "CTBP2": {
+   "rank": 65,
+   "rank_degree_adjusted": 169,
+   "tier": "robust (19b)",
+   "rank_strict_network": 249,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "ARF3": {
+   "rank": 67,
+   "rank_degree_adjusted": 61,
+   "tier": "robust (19b)",
+   "rank_strict_network": 8934,
+   "degree_sensitive": false,
+   "category": "Artefact (STRING v12.0 CDKN2A link)"
+  },
+  "CCL2": {
+   "rank": 68,
+   "rank_degree_adjusted": 347,
+   "tier": "robust (19b)",
+   "rank_strict_network": 5329,
+   "degree_sensitive": true,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "SERTAD1": {
+   "rank": 69,
+   "rank_degree_adjusted": 12,
+   "tier": "robust (19b)",
+   "rank_strict_network": 1256,
+   "degree_sensitive": false,
+   "category": "Not robust to the network (literature/database edges)"
+  },
+  "CDC7": {
+   "rank": 70,
+   "rank_degree_adjusted": 182,
+   "tier": "robust (19b)",
+   "rank_strict_network": 323,
+   "degree_sensitive": true,
+   "category": "Network-robust candidate"
+  },
+  "GAPDH": {
+   "category": "Filtered",
+   "filter_reason": "housekeeping"
+  },
+  "ACTB": {
+   "category": "Filtered",
+   "filter_reason": "housekeeping"
+  },
+  "ACTR2": {
+   "category": "Filtered",
+   "filter_reason": "housekeeping (ubiquitously high, invariant expression)"
+  },
+  "SRC": {
+   "category": "Filtered",
+   "filter_reason": "hub-driven"
+  },
+  "CDK1": {
+   "category": "Filtered",
+   "filter_reason": "hub-driven"
+  },
+  "HDAC1": {
+   "category": "Filtered",
+   "filter_reason": "hub-driven"
+  },
+  "CDC42": {
+   "category": "Filtered",
+   "filter_reason": "hub-driven"
+  },
+  "MTAP": {
+   "category": "Filtered",
+   "filter_reason": "co-deletion passenger of CDKN2A (0.2 Mb)"
+  },
+  "KLHL9": {
+   "category": "Filtered",
+   "filter_reason": "co-deletion passenger of CDKN2B (0.7 Mb)"
+  },
+  "PIP4K2C": {
+   "category": "Filtered",
+   "filter_reason": "amplicon passenger of CDK4 (0.2 Mb)"
+  },
+  "DDIT3": {
+   "category": "Filtered",
+   "filter_reason": "amplicon passenger of CDK4 (0.2 Mb)"
+  },
+  "COL1A2": {
+   "category": "Filtered",
+   "filter_reason": "amplicon passenger of CDK6 (1.8 Mb)"
+  },
+  "SCRIB": {
+   "category": "Filtered",
+   "filter_reason": "co-amplified with MYC (8q)"
+  },
+  "NDRG1": {
+   "category": "Filtered",
+   "filter_reason": "co-amplified with MYC (8q)"
+  },
+  "PTK2": {
+   "category": "Filtered",
+   "filter_reason": "co-amplified with MYC (8q)"
+  },
+  "AGO2": {
+   "category": "Filtered",
+   "filter_reason": "co-amplified with MYC (8q)"
+  }
+ },
+ "methylation": {
+  "XIAP": {
+   "raw_HR": 2.2,
+   "combat_HR": 2.15,
+   "combat_p": 0.0005,
+   "women_HR": 2.14,
+   "men_HR": 0.95,
+   "sex_interaction_p": 0.024,
+   "CGGA_HR": 1.35,
+   "replicated": "no"
+  },
+  "HOXA9": {
+   "raw_HR": 0.56,
+   "combat_HR": 0.56,
+   "combat_q": 0.02,
+   "CGGA_HR": 1.15,
+   "CGGA_low": 0.73,
+   "CGGA_high": 1.83,
+   "CGGA_one_sided_p": 0.73,
+   "power_at_TCGA_effect": 0.9,
+   "random_effects_HR": 0.78,
+   "I2": 0.86,
+   "replicated": "no"
+  },
+  "artefacts": [
+   "FGF12",
+   "MRPS24",
+   "STX8",
+   "WDR16"
+  ]
+ }
+}
