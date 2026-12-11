@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GBM-XAI Agent</title>
+<style>body{font-family:Arial;padding:20px;background:#f5f5f5}h1{color:#222}.box{background:white;padding:20px;border-radius:12px;max-width:900px;margin:auto}input{width:100%;padding:12px;margin:10px 0}table{width:100%;border-collapse:collapse}td,th{border:1px solid #ddd;padding:8px;text-align:left}button{background:#6a5cff;color:white;border:none;padding:12px 18px;border-radius:8px;cursor:pointer}</style>
+</head><body><div class="box">
+<h1>🧠 GBM-XAI Agent</h1>
+<p>Gene Prioritization + Survival Prediction for Glioblastoma (GBM)</p>
+<input id="q" placeholder="Gene likhein, jaise TP53, EGFR, PTEN...">
+<button onclick="search()">Search Gene</button>
+<div id="out" style="margin-top:15px">Data load ho raha hai...</div>
+</div>
+<script>
+let DATA=[];
+async function load(){
+  try{
+    const r1 = await fetch('gene_atlas.json'); DATA = await r1.json();
+    document.getElementById('out').innerHTML = 'Data load ho gaya. Gene search karein. Total: ' + (DATA.length || 'Loaded');
+  }catch(e){
+    try{
+      const r2 = await fetch('final_results.json'); DATA = await r2.json();
+      document.getElementById('out').innerHTML = 'Final results load ho gaye.';
+    }catch(e2){ document.getElementById('out').innerHTML = 'JSON load nahi hua. File ka naam check karein.'; }
+  }
+}
+function search(){
+  const q = document.getElementById('q').value.toLowerCase().trim();
+  if(!q) return;
+  const txt = JSON.stringify(DATA).toLowerCase();
+  if(txt.includes(q)){
+    document.getElementById('out').innerHTML = '<b>'+q.toUpperCase()+'</b> aap ke data me maujood hai. Poora record dekhne ke liye neechay JSON files check karein.';
+  } else {
+    document.getElementById('out').innerHTML = '<b>'+q.toUpperCase()+'</b> is list me nahi mila.';
+  }
+}
+load();
+</script></body></html>
